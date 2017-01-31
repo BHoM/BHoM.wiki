@@ -12,8 +12,8 @@ The following local coordinate system is adopted for 1D-elements such as beams a
 ## Section property nomenclature
 
 GrossArea - Area of the section property  
-I<sub>y</sub> - Second moment of ares, major axis  
-I<sub>z</sub> - Second moment of ares, minor axis  
+I<sub>y</sub> - Second moment of area, major axis  
+I<sub>z</sub> - Second moment of area, minor axis  
 Z<sub>y</sub> - Elastic bending capacity, major axis  
 Z<sub>z</sub> - Elastic bending capacity, minor axis  
 S<sub>y</sub> - Plastic bending capacity, major axis  
