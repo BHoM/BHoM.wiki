@@ -42,4 +42,4 @@ Same sign convention as for major axis.
 Torsional moment M<sub>x</sub>  
 Right hand rule applied.  
 
-<img src="https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/BHoM%20Wiki/BHoM%20Structual%20conv%20Torsion.PNG" width="500">  
+<img src="https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/BHoM%20Wiki/BHoM%20Structual%20conv%20Torsion.PNG" width="300">  
