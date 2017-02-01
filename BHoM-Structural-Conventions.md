@@ -20,9 +20,16 @@ S<sub>y</sub> - Plastic bending capacity, major axis
 S<sub>z</sub> - Plastic bending capacity, minor axis  
 Rg<sub>y</sub> - Radius of gyration, major axis  
 Rg<sub>z</sub> - Radius of gyration, minor axis  
-V<sub>y</sub> - Distance centre to top fibre
-Vp<sub>y</sub> - Distance centre to bottom fibre
-V<sub>z</sub> - Distance centre to rightmost fibre
-Vp<sub>z</sub> - Distance centre to leftmost fibre
+V<sub>y</sub> - Distance centre to top fibre  
+Vp<sub>y</sub> - Distance centre to bottom fibre  
+V<sub>z</sub> - Distance centre to rightmost fibre  
+Vp<sub>z</sub> - Distance centre to leftmost fibre  
 As<sub>y</sub> - Shear area, major axis  
 As<sub>z</sub> - Shear area, minor axis  
+
+## Signs of section forces
+
+Axial force F<sub>x</sub>  
+Positive (+) =  Tension  
+Negative (-) =  Compression
+
