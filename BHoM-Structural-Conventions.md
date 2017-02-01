@@ -31,5 +31,15 @@ As<sub>z</sub> - Shear area, minor axis
 
 Axial force F<sub>x</sub>  
 Positive (+) =  Tension  
-Negative (-) =  Compression
+Negative (-) =  Compression  
+  
+Major axis bending moment M<sub>y</sub> and shear force F<sub>z</sub>  
+<img src="https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/BHoM%20Wiki/BHoM%20Structual%20conv%20Moment%20and%20shear%20dir.PNG" width="500">  
+  
+Minor axis bending moment M<sub>z</sub> and shear force F<sub>y</sub> 
+Same sign convention as for major axis.  
+  
+Torsional moment M<sub>x</sub>  
+Right hand rule applied.  
 
+<img src="https://github.com/BuroHappoldEngineering/BHoM_Documentation/blob/master/Images/BHoM%20Wiki/BHoM%20Structual%20conv%20Torsion.PNG width="500">  
