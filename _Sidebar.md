@@ -4,8 +4,8 @@
 
 - _Environment oM_:    
 [**Introduction**](Environment_oM)  
-[**Geometrical Objects**](Environment_oM_Geometrical)  
-[**Material Objects**](Environment_oM_Material)   
+[**Geometrical Objects**](Environment_oM---Geometrical)  
+[**Material Objects**](Environment_oM---Material)   
 
 - _Physical oM_:      
-[**Constructions**](Physical_oM_Constructions)   
+[**Constructions**](Physical_oM---Constructions)   
