@@ -1,5 +1,6 @@
 [**Home**](https://github.com/BHoM/BHoM/wiki)
-[**Introduction to the BHoM**](https://github.com/BHoM/documentation/wiki)
+
+- [**Introduction to the BHoM**](https://github.com/BHoM/documentation/wiki)
 
 - _Environment oM_:    
 [**Introduction**](Environment_oM)  
