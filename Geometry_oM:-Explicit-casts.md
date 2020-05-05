@@ -21,8 +21,8 @@ All of this has not been implemented as of now, but details a scope and the conc
 |From\To       |Arc    |Circle |Ellipse |Line    |NurbsCurve |PolyCurve |Polyline  |
 |---           |-------|-------|--------|--------|-----------|----------|----------|
 |**Arc**       |       |*      |*       |-       |method     |Yes       |-         |
-|**Circle**    |Yes    |       |Yes     |-       |method     |Yes       |-         |
-|**Ellipse**   |*      |*      |        |-       |method     |Yes       |-         |
+|**Circle**    |Yes    |       |Yes     |-       |Yes        |Yes       |-         |
+|**Ellipse**   |*      |*      |        |-       |Yes        |Yes       |-         |
 |**Line**      |-      |-      |-       |        |Yes        |Yes       |Yes       |
 |**NurbsCurve**|Difficult|Difficult|Difficult|*  |           |Yes       |*         |
 |**PolyCurve** |*      |*      |*       |*       |**         |          |*         |
