@@ -9,3 +9,6 @@
 
 - _Physical oM_:      
 [**Constructions**](Physical_oM---Constructions)   
+
+- _LifeCycleAssessment oM_:      
+[**Introduction**](https://github.com/BHoM/BHoM/wiki/LifeCycleAssessment_oM)   
