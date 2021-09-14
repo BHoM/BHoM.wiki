@@ -12,3 +12,5 @@
 
 - _LifeCycleAssessment oM_:      
 [**Introduction**](https://github.com/BHoM/BHoM/wiki/LifeCycleAssessment_oM)   
+[**The EPD**](https://github.com/BHoM/BHoM/wiki/LifeCycleAssessment-oM-:-The-EPD)  
+
